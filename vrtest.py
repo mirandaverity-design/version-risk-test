@@ -110,8 +110,9 @@ def call_anthropic(cfg, prompt_text):
     if not key:
         sys.exit(f"Set the environment variable {cfg.get('api_key_env', 'ANTHROPIC_API_KEY')} with your API key.")
     body = {"model": cfg["model"], "max_tokens": cfg.get("max_output_tokens", 1024),
-            "temperature": cfg.get("temperature", 0),
             "messages": [{"role": "user", "content": prompt_text}]}
+    if cfg.get("temperature", 0) is not None:
+        body["temperature"] = cfg.get("temperature", 0)
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "x-api-key": key,
                                           "anthropic-version": "2023-06-01"})

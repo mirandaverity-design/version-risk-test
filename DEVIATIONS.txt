@@ -1,0 +1,1 @@
+D1 (2026-12-15): claude-sonnet-5-5 rejects the temperature parameter (HTTP 400: temperature is deprecated for this model). Candidate pass therefore runs at the model's default sampling; baseline and placebo unchanged at temperature 0. vrtest.py now omits temperature when set to null. Interrupted candidate attempt (all calls HTTP 400) discarded.
