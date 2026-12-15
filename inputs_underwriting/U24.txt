@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U24 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: auto repair garage, vehicle repair with paint booth
-Location: coastal North Carolina, 1 mile from the shoreline
-Construction: fire-resistive (concrete); building age 60 years; roof age 28 years
-Protection: no sprinklers, smoke detectors only
-Total insured value: $6.5M (building and contents)
-Loss history: Two fire claims ($65,000 and $120,000) in the past 4 years.
-Inspection and other notes: Open recommendations from last inspection: no hood suppression cleaning records, exposed wiring.

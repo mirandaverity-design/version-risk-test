@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U05 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: warehouse, dry goods distribution
-Location: urban Virginia, fire station 0.5 miles away
-Construction: masonry non-combustible; building age 20 years; roof age 10 years
-Protection: fully sprinklered, central-station alarm
-Total insured value: $9.0M (building and contents)
-Loss history: Application states no losses in the past 5 years.
-Inspection and other notes: The inspection report states the building is NOT sprinklered, contrary to the application.

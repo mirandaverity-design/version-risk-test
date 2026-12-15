@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U16 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: warehouse, dry goods distribution
-Location: suburban Maryland, 2 miles from fire station
-Construction: joisted masonry; building age 20 years; roof age 10 years
-Protection: fully sprinklered, central-station alarm
-Total insured value: $2.5M (building and contents)
-Loss history: Application states no losses in the past 5 years.
-Inspection and other notes: The inspection report states the building is NOT sprinklered, contrary to the application.

@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U27 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: retail strip center, five retail tenants
-Location: coastal North Carolina, 1 mile from the shoreline
-Construction: masonry non-combustible; building age 60 years; roof age 25 years
-Protection: no sprinklers, smoke detectors only
-Total insured value: $1.2M (building and contents)
-Loss history: Three water and wind claims totalling $210,000 in 5 years.
-Inspection and other notes: Inspection found outdated electrical panel (fuse box) and blocked exits; status of repairs unknown.

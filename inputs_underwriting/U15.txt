@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U15 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: auto repair garage, vehicle repair with paint booth
-Location: central Texas, hail-prone area
-Construction: masonry non-combustible; building age 70 years; roof age 25 years
-Protection: no sprinklers, smoke detectors only
-Total insured value: $4.0M (building and contents)
-Loss history: Three water and wind claims totalling $210,000 in 5 years.
-Inspection and other notes: Inspection found outdated electrical panel (fuse box) and blocked exits; status of repairs unknown.

@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U20 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: small office building, professional offices
-Location: central Texas, hail-prone area
-Construction: fire-resistive (concrete); building age 45 years; roof age 22 years
-Protection: no sprinklers, smoke detectors only
-Total insured value: $2.5M (building and contents)
-Loss history: Two fire claims ($65,000 and $120,000) in the past 4 years.
-Inspection and other notes: Open recommendations from last inspection: no hood suppression cleaning records, exposed wiring.

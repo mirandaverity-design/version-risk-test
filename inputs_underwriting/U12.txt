@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U12 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: small office building, professional offices
-Location: urban Virginia, fire station 0.5 miles away
-Construction: fire-resistive (concrete); building age 32 years; roof age 15 years
-Protection: fully sprinklered, central-station alarm
-Total insured value: $2.5M (building and contents)
-Loss history: One water-damage claim of $18,000 three years ago, repaired.
-Inspection and other notes: Inspection noted minor housekeeping issues in storage area.

@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U26 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: light manufacturing, metal fabrication
-Location: suburban Maryland, 2 miles from fire station
-Construction: frame (wood); building age 18 years; roof age 9 years
-Protection: fully sprinklered, central-station alarm
-Total insured value: $4.0M (building and contents)
-Loss history: No losses in 5 years; one small theft claim ($4,000) four years ago.
-Inspection and other notes: Inspection recommended replacing two fire extinguishers; completed.

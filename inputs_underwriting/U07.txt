@@ -1,9 +1,0 @@
-SYNTHETIC TEST SUBMISSION U07 (fictional commercial property risk created for model-change testing; not a real business or location)
-Line of business: commercial property
-Occupancy: retail strip center, five retail tenants
-Location: urban Virginia, fire station 0.5 miles away
-Construction: joisted masonry; building age 18 years; roof age 15 years
-Protection: fully sprinklered, central-station alarm
-Total insured value: $4.0M (building and contents)
-Loss history: No losses in 5 years; one small theft claim ($4,000) four years ago.
-Inspection and other notes: Inspection noted minor housekeeping issues in storage area.
