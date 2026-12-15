@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S23 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S23
+Sector: consumer fintech
+Stage: seed; raising $3.0M
+Customer: gig workers
+Problem: irregular income makes budgeting and saving hard.
+Product: a mobile app that smooths income into a weekly paycheck.
+Market: Bottom-up market estimate: about 40,000 target accounts at $9,000 average annual contract value (about $360M).
+Team: CEO: 4 years in consulting with clients in the sector; CTO: 3 years as a software engineer. CTO is full-time; CEO is full-time from next month.
+Traction and financials: One large customer accounts for 70% of $15K monthly revenue; two smaller customers in onboarding; 12 months of runway.
+Competition and defensibility: Differentiation is mainly speed of setup; an incumbent has announced a similar feature.

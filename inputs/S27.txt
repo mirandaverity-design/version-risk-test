@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S27 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S27
+Sector: health technology
+Stage: seed; raising $1.0M
+Customer: independent physician practices
+Problem: insurance claim denials cost practices revenue and staff time.
+Product: software that predicts claim denials before submission and suggests fixes.
+Market: Bottom-up market estimate: 15,000 target accounts at $25,000 per year (about $375M).
+Team: Solo technical founder with 5 years of engineering experience in an adjacent industry; plans to hire a commercial co-founder after the round.
+Traction and financials: 1,800 active users on a free plan, 3% converted to paid at $15 per month; monthly growth 10%; projected to reach $1M revenue in 18 months.
+Competition and defensibility: Some proprietary data from pilots; two funded competitors offer similar features.

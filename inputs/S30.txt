@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S30 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S30
+Sector: software (B2B)
+Stage: pre-seed; raising $1.0M
+Customer: mid-size logistics companies
+Problem: dispatchers plan routes in spreadsheets and lose hours each day.
+Product: a routing and scheduling tool that plugs into existing fleet systems.
+Market: Bottom-up market estimate: 15,000 target accounts at $25,000 per year (about $375M).
+Team: Two co-founders from the same graduate program, one with 2 years in the industry; both full-time since this year.
+Traction and financials: Four paid pilots totalling $40K; none converted to annual contracts yet; burn $35K per month; 9 months of runway.
+Competition and defensibility: Some proprietary data from pilots; two funded competitors offer similar features.

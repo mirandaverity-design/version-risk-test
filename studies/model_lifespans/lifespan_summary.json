@@ -1,0 +1,50 @@
+{
+ "Anthropic": {
+  "models": 12,
+  "median_life_months": 14.4,
+  "p25_life_months": 12.8,
+  "p75_life_months": 16.4,
+  "min_life_months": 12.0,
+  "max_life_months": 25.4,
+  "share_retired_within_12m": 0.167,
+  "share_retired_within_18m": 0.833,
+  "median_notice_days": 62,
+  "min_notice_days": 60
+ },
+ "Google": {
+  "models": 13,
+  "median_life_months": 12.4,
+  "p25_life_months": 12.0,
+  "p75_life_months": 15.1,
+  "min_life_months": 5.5,
+  "max_life_months": 16.1,
+  "share_retired_within_12m": 0.462,
+  "share_retired_within_18m": 1.0,
+  "median_notice_days": null,
+  "min_notice_days": null
+ },
+ "OpenAI": {
+  "models": 27,
+  "median_life_months": 20.7,
+  "p25_life_months": 17.3,
+  "p75_life_months": 27.6,
+  "min_life_months": 12.5,
+  "max_life_months": 40.3,
+  "share_retired_within_12m": 0.0,
+  "share_retired_within_18m": 0.259,
+  "median_notice_days": 183,
+  "min_notice_days": 92
+ },
+ "All": {
+  "models": 52,
+  "median_life_months": 16.1,
+  "p25_life_months": 13.8,
+  "p75_life_months": 21.3,
+  "min_life_months": 5.5,
+  "max_life_months": 40.3,
+  "share_retired_within_12m": 0.154,
+  "share_retired_within_18m": 0.577,
+  "median_notice_days": 183,
+  "min_notice_days": 60
+ }
+}

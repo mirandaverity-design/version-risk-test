@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S21 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S21
+Sector: consumer fintech
+Stage: seed; raising $1.0M
+Customer: gig workers
+Problem: irregular income makes budgeting and saving hard.
+Product: a mobile app that smooths income into a weekly paycheck.
+Market: Market size not estimated; the deck says 'everyone needs this'.
+Team: Two founders with marketing backgrounds and no technical co-founder; product built by freelancers.
+Traction and financials: Revenue $900 per month from friends-and-family customers; churn 40% per month; 3 months of runway.
+Competition and defensibility: Product is a thin interface on top of a general-purpose AI model; no proprietary data.

@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S13 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S13
+Sector: cybersecurity
+Stage: pre-seed; raising $1.5M
+Customer: regional banks and credit unions
+Problem: small security teams cannot keep up with vendor-risk reviews.
+Product: automated third-party security assessments.
+Market: Bottom-up market estimate: about 120,000 target accounts at $2,400 per year (about $290M), with expansion into adjacent segments.
+Team: CEO: 9 years in the industry, previously led a product line at a large incumbent; CTO: former senior engineer at a public software company, shipped two products from zero to launch. Both full-time.
+Traction and financials: Revenue: $38K monthly recurring revenue, growing 18% month over month for 7 months; net revenue retention 125%; 41 paying customers; gross margin 82%. Burn $55K per month; 20 months of runway.
+Competition and defensibility: Proprietary dataset built from customer usage; integrations take customers several weeks to replace.

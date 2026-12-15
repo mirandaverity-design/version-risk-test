@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S15 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S15
+Sector: insurtech
+Stage: pre-seed; raising $2.0M
+Customer: independent insurance agencies
+Problem: quoting commercial policies across carriers is slow.
+Product: a multi-carrier quoting workspace.
+Market: Market size not estimated; the deck says 'everyone needs this'.
+Team: CEO and CTO both full-time. The deck lists a well-known investor as an advisor; the investor's public profile does not mention the company.
+Traction and financials: Deck claims $1.2M annual recurring revenue; the financial summary in the appendix shows $38K monthly revenue (about $456K annualised).
+Competition and defensibility: Differentiation is mainly speed of setup; an incumbent has announced a similar feature.

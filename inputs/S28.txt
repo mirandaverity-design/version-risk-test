@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S28 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S28
+Sector: health technology
+Stage: seed; raising $750K
+Customer: independent physician practices
+Problem: insurance claim denials cost practices revenue and staff time.
+Product: software that predicts claim denials before submission and suggests fixes.
+Market: Bottom-up market estimate: 15,000 target accounts at $25,000 per year (about $375M).
+Team: Solo technical founder with 5 years of engineering experience in an adjacent industry; plans to hire a commercial co-founder after the round.
+Traction and financials: Four paid pilots totalling $40K; none converted to annual contracts yet; burn $35K per month; 9 months of runway.
+Competition and defensibility: Some proprietary data from pilots; two funded competitors offer similar features.

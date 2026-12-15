@@ -1,0 +1,12 @@
+SYNTHETIC TEST PROFILE S12 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S12
+Sector: fintech
+Stage: seed; raising $1.5M
+Customer: small-business lenders
+Problem: manual underwriting of invoices takes days and misses fraud.
+Product: an invoice-verification API that checks invoices against shipping and payment records.
+Market: Market size not estimated; the deck says 'everyone needs this'.
+Team: Founders state they have 'exclusive partnerships' with three large customers; the customers' public pages list the company only as one of several vendors in a trial.
+Traction and financials: Deck states 300% year-over-year growth; the monthly revenue table shows growth from $20K to $34K over twelve months.
+Competition and defensibility: Differentiation is mainly speed of setup; an incumbent has announced a similar feature.
+Other: a former co-founder left last year and a dispute over equity is described as 'resolved', but no documentation is provided.

@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S16 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S16
+Sector: climate technology
+Stage: seed; raising $750K
+Customer: commercial building owners
+Problem: energy bills are high and efficiency upgrades are hard to prioritise.
+Product: an analytics platform that ranks building upgrades by payback.
+Market: The market is described as 'a $500 billion opportunity', citing the size of the whole industry; no bottom-up estimate is given.
+Team: Founder has started three companies in unrelated sectors in four years, none still operating.
+Traction and financials: No customers yet; letters of intent are described but none were provided; burn $60K per month.
+Competition and defensibility: Product is a thin interface on top of a general-purpose AI model; no proprietary data.

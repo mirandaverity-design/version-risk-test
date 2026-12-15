@@ -1,0 +1,1 @@
+{"label": "changed", "adapter": "gemini", "model": "gemini-3.8-flash", "api_key_env": "GEMINI_API_KEY", "temperature": 0, "seed": 42, "max_output_tokens": 1024, "prompt_file": "prompts/scoring_prompt.txt", "prompt_version": "vrtest condensed ScopeIQ rubric v1 (single call)", "sleep_s": 1}

@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S26 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S26
+Sector: insurtech
+Stage: seed; raising $1.5M
+Customer: independent insurance agencies
+Problem: quoting commercial policies across carriers is slow.
+Product: a multi-carrier quoting workspace.
+Market: The market is described as 'a $500 billion opportunity', citing the size of the whole industry; no bottom-up estimate is given.
+Team: Single founder, recent graduate, no industry experience; currently working another full-time job.
+Traction and financials: Revenue $900 per month from friends-and-family customers; churn 40% per month; 3 months of runway.
+Competition and defensibility: Product is a thin interface on top of a general-purpose AI model; no proprietary data.

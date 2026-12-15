@@ -1,0 +1,9 @@
+SYNTHETIC TEST SUBMISSION U11 (fictional commercial property risk created for model-change testing; not a real business or location)
+Line of business: commercial property
+Occupancy: auto repair garage, vehicle repair with paint booth
+Location: coastal North Carolina, 1 mile from the shoreline
+Construction: joisted masonry; building age 20 years; roof age 6 years
+Protection: fully sprinklered, central-station alarm
+Total insured value: $6.5M (building and contents)
+Loss history: Application states no losses in the past 5 years.
+Inspection and other notes: The inspection report states the building is NOT sprinklered, contrary to the application.

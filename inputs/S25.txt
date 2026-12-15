@@ -1,0 +1,12 @@
+SYNTHETIC TEST PROFILE S25 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S25
+Sector: consumer fintech
+Stage: pre-seed; raising $1.0M
+Customer: gig workers
+Problem: irregular income makes budgeting and saving hard.
+Product: a mobile app that smooths income into a weekly paycheck.
+Market: Market size not estimated; the deck says 'everyone needs this'.
+Team: CEO states he was 'Head of AI at a major bank'; his public profile lists a six-month contract role as a data analyst. CTO: 4 years as a software engineer. Both full-time.
+Traction and financials: Deck claims $1.2M annual recurring revenue; the financial summary in the appendix shows $38K monthly revenue (about $456K annualised).
+Competition and defensibility: Some proprietary data from pilots; two funded competitors offer similar features.
+Other: a former co-founder left last year and a dispute over equity is described as 'resolved', but no documentation is provided.

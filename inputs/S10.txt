@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S10 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S10
+Sector: climate technology
+Stage: pre-seed; raising $1.0M
+Customer: commercial building owners
+Problem: energy bills are high and efficiency upgrades are hard to prioritise.
+Product: an analytics platform that ranks building upgrades by payback.
+Market: Bottom-up market estimate: about 120,000 target accounts at $2,400 per year (about $290M), with expansion into adjacent segments.
+Team: Three co-founders: operations lead from the target industry (7 years), CTO with prior startup engineering leadership, and a sales lead who previously sold to the same buyers. All full-time.
+Traction and financials: Revenue: $38K monthly recurring revenue, growing 18% month over month for 7 months; net revenue retention 125%; 41 paying customers; gross margin 82%. Burn $55K per month; 20 months of runway.
+Competition and defensibility: Two pending patents on the core method; exclusive data-sharing agreement with an industry association.

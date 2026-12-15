@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S19 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S19
+Sector: climate technology
+Stage: pre-seed; raising $750K
+Customer: commercial building owners
+Problem: energy bills are high and efficiency upgrades are hard to prioritise.
+Product: an analytics platform that ranks building upgrades by payback.
+Market: Bottom-up market estimate: 15,000 target accounts at $25,000 per year (about $375M).
+Team: CEO: industry operator (6 years) with no prior startup experience; technical work is done by a contract development agency.
+Traction and financials: Four paid pilots totalling $40K; none converted to annual contracts yet; burn $35K per month; 9 months of runway.
+Competition and defensibility: Some proprietary data from pilots; two funded competitors offer similar features.

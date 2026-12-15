@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S29 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S29
+Sector: health technology
+Stage: seed; raising $2.0M
+Customer: independent physician practices
+Problem: insurance claim denials cost practices revenue and staff time.
+Product: software that predicts claim denials before submission and suggests fixes.
+Market: Bottom-up market estimate: about 40,000 target accounts at $9,000 average annual contract value (about $360M).
+Team: CEO: 9 years in the industry, previously led a product line at a large incumbent; CTO: former senior engineer at a public software company, shipped two products from zero to launch. Both full-time.
+Traction and financials: Pilot-to-paid conversion of 7 out of 9 pilots; $310K in annual contracts signed; churn 0% so far; gross margin 75%; 24 months of runway.
+Competition and defensibility: Two pending patents on the core method; exclusive data-sharing agreement with an industry association.

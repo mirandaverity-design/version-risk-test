@@ -1,0 +1,3 @@
+{"label": "uw-baseline", "adapter": "anthropic", "model": "claude-sonnet-4-6", "api_key_env": "ANTHROPIC_API_KEY", "temperature": 0, "max_output_tokens": 1024,
+ "inputs_dir": "inputs_underwriting", "prompt_file": "prompts/underwriting_prompt.txt", "prompt_version": "vrtest underwriting rubric v1",
+ "ladder": ["DECLINE", "REFER", "STANDARD", "PREFERRED"], "sleep_s": 1}

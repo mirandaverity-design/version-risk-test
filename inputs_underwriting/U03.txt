@@ -1,0 +1,9 @@
+SYNTHETIC TEST SUBMISSION U03 (fictional commercial property risk created for model-change testing; not a real business or location)
+Line of business: commercial property
+Occupancy: self-storage facility, storage units
+Location: suburban Maryland, 2 miles from fire station
+Construction: fire-resistive (concrete); building age 60 years; roof age 28 years
+Protection: no sprinklers, smoke detectors only
+Total insured value: $4.0M (building and contents)
+Loss history: Two fire claims ($65,000 and $120,000) in the past 4 years.
+Inspection and other notes: Inspection found outdated electrical panel (fuse box) and blocked exits; status of repairs unknown.

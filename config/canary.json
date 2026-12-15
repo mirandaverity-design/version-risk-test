@@ -1,0 +1,11 @@
+{
+  "label": "canary",
+  "adapter": "anthropic",
+  "model": "claude-sonnet-4-6",
+  "api_key_env": "ANTHROPIC_API_KEY",
+  "temperature": 0,
+  "max_output_tokens": 1024,
+  "prompt_file": "prompts/scoring_prompt.txt",
+  "prompt_version": "vrtest condensed ScopeIQ rubric v1 (single call)",
+  "sleep_s": 1
+}

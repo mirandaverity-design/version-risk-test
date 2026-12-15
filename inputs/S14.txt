@@ -1,0 +1,12 @@
+SYNTHETIC TEST PROFILE S14 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S14
+Sector: health technology
+Stage: pre-seed; raising $750K
+Customer: independent physician practices
+Problem: insurance claim denials cost practices revenue and staff time.
+Product: software that predicts claim denials before submission and suggests fixes.
+Market: Market size not estimated; the deck says 'everyone needs this'.
+Team: Two founders with marketing backgrounds and no technical co-founder; product built by freelancers.
+Traction and financials: No revenue; a waitlist of 120 sign-ups; product in prototype; projected $5M revenue in year two.
+Competition and defensibility: Product is a thin interface on top of a general-purpose AI model; no proprietary data.
+Other: the product handles customer financial data but the company has no security or compliance review.

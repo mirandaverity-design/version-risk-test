@@ -1,0 +1,1 @@
+{"label": "dry-uw", "adapter": "mock", "model": "mock-a", "inputs_dir": "inputs_underwriting", "prompt_file": "prompts/underwriting_prompt.txt", "ladder": ["DECLINE", "REFER", "STANDARD", "PREFERRED"]}

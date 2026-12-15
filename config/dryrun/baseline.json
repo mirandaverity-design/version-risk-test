@@ -1,0 +1,1 @@
+{"label": "dryrun-baseline", "adapter": "mock", "model": "mock-a", "temperature": 0, "prompt_file": "prompts/scoring_prompt.txt", "prompt_version": "test"}

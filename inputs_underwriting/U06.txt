@@ -1,0 +1,9 @@
+SYNTHETIC TEST SUBMISSION U06 (fictional commercial property risk created for model-change testing; not a real business or location)
+Line of business: commercial property
+Occupancy: retail strip center, five retail tenants
+Location: suburban Maryland, 2 miles from fire station
+Construction: fire-resistive (concrete); building age 8 years; roof age 3 years
+Protection: fully sprinklered, central-station alarm
+Total insured value: $2.5M (building and contents)
+Loss history: No property losses in the past 5 years.
+Inspection and other notes: Recent inspection: no recommendations.

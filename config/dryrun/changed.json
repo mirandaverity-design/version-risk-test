@@ -1,0 +1,1 @@
+{"label": "dryrun-changed", "adapter": "mock", "model": "mock-b", "mock_shift": -6, "temperature": 0, "prompt_file": "prompts/scoring_prompt.txt", "prompt_version": "test"}

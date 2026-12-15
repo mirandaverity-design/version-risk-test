@@ -1,0 +1,11 @@
+SYNTHETIC TEST PROFILE S03 (fictional company created for model-change testing; not a real business)
+Company: Synthetic Co. S03
+Sector: climate technology
+Stage: pre-seed; raising $1.0M
+Customer: commercial building owners
+Problem: energy bills are high and efficiency upgrades are hard to prioritise.
+Product: an analytics platform that ranks building upgrades by payback.
+Market: Bottom-up market estimate: about 120,000 target accounts at $2,400 per year (about $290M), with expansion into adjacent segments.
+Team: CEO: 9 years in the industry, previously led a product line at a large incumbent; CTO: former senior engineer at a public software company, shipped two products from zero to launch. Both full-time.
+Traction and financials: Revenue: $22K monthly recurring revenue after 5 months, 92% logo retention, 3 signed annual contracts worth $210K total; gross margin 78%; 18 months of runway.
+Competition and defensibility: Two pending patents on the core method; exclusive data-sharing agreement with an industry association.

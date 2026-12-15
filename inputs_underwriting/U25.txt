@@ -1,0 +1,9 @@
+SYNTHETIC TEST SUBMISSION U25 (fictional commercial property risk created for model-change testing; not a real business or location)
+Line of business: commercial property
+Occupancy: hotel, 48-room limited-service hotel
+Location: urban Virginia, fire station 0.5 miles away
+Construction: fire-resistive (concrete); building age 25 years; roof age 15 years
+Protection: partially sprinklered, local alarm
+Total insured value: $1.2M (building and contents)
+Loss history: No losses in 5 years; one small theft claim ($4,000) four years ago.
+Inspection and other notes: Inspection noted minor housekeeping issues in storage area.
