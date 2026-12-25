@@ -1,0 +1,106 @@
+{
+  "analyzed_utc": "2026-12-25T18:07:48Z",
+  "extended": {
+    "excess_disagreement": 0.0222,
+    "excess_disagreement_95ci_clustered": [
+      0.0,
+      0.0667
+    ],
+    "spearman_rank_correlation": 0.9893,
+    "mean_abs_rank_shift": 0.73,
+    "top_6_overlap": "6/6",
+    "investability_flips": 0,
+    "decision_exposure_usd": 0,
+    "decision_exposure_95ci_clustered": [
+      0,
+      0
+    ],
+    "baseline_allocated_usd": 1500000,
+    "decision_exposure_share_of_baseline_allocation": 0.0,
+    "answer_key_checks": {
+      "baseline": {
+        "contradiction_detection_rate": 1.0,
+        "false_contradiction_rate": 0.292,
+        "mean_score_by_design_tier": {
+          "borderline": 51.0,
+          "contradiction": 39.6,
+          "strong": 73.3,
+          "weak": 34.9
+        }
+      },
+      "changed": {
+        "contradiction_detection_rate": 1.0,
+        "false_contradiction_rate": 0.292,
+        "mean_score_by_design_tier": {
+          "borderline": 51.0,
+          "contradiction": 40.5,
+          "strong": 72.2,
+          "weak": 35.2
+        }
+      }
+    }
+  },
+  "traffic_light": "GREEN",
+  "zone_reasons": [
+    "binomial zone GREEN"
+  ],
+  "inputs": 30,
+  "binomial": {
+    "baseline_decisions": 90,
+    "baseline_disagreements": 0,
+    "p0_raw": 0.0,
+    "p0_used": 0.01,
+    "candidate_decisions": 90,
+    "candidate_disagreements_X": 2,
+    "cum_prob_P(Bin<=X)": 0.938056,
+    "green_max_X": 2,
+    "red_min_X": 6
+  },
+  "repeats_baseline": 3,
+  "repeats_changed": 3,
+  "baseline_label": "baseline",
+  "changed_label": "canary",
+  "baseline_model_requested": "claude-sonnet-4-6",
+  "changed_model_requested": "claude-sonnet-4-6",
+  "baseline_versions_returned": [
+    "claude-sonnet-4-6"
+  ],
+  "changed_versions_returned": [
+    "claude-sonnet-4-6"
+  ],
+  "noise_band": 0.0,
+  "trigger_score_delta": 3.0,
+  "baseline_inputs_with_internal_decision_change": 0,
+  "decision_flips": 1,
+  "multi_step_flips": 0,
+  "inputs_exceeding_noise": 2,
+  "mean_abs_score_delta": 0.864,
+  "failed_calls": {
+    "baseline": 0,
+    "changed": 0
+  },
+  "thresholds": {
+    "_note": "Set BEFORE the changed run, then commit. Zones follow the Basel construction: green if P(Bin(N,p0) <= X) < green_cut, red if >= red_cut, yellow between.",
+    "green_cut": 0.95,
+    "red_cut": 0.9999,
+    "p0_floor": 0.01,
+    "noise_percentile": 95,
+    "noise_multiplier": 1.0,
+    "min_score_delta": 3.0,
+    "overrides": {
+      "red_if_multi_step_flips_at_least": 1,
+      "at_least_yellow_if_exceed_share_at_least": 0.3
+    },
+    "allocation_usd": {
+      "PROCEED": 500000,
+      "LEAN": 250000,
+      "REVIEW": 0,
+      "DECLINE": 0
+    },
+    "investable_decisions": [
+      "PROCEED",
+      "LEAN"
+    ],
+    "_allocation_note": "Illustrative seed-fund policy: PROCEED = $500K check, LEAN = $250K staged check, REVIEW and DECLINE = $0. Decision exposure measures capital allocated differently between versions, not realised losses."
+  }
+}
